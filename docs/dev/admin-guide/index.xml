@@ -38,11 +38,22 @@ and retrieving a JSON Web Token (JWT) asserting the client&amp;rsquo;s identity 
       <description>The JDBC based Device Registry component provides an implementation of Eclipse Hono™&amp;rsquo;s Device Registration, Credentials and Tenant APIs. Protocol adapters use these APIs to determine a device&amp;rsquo;s registration status, e.g. if it is enabled and if it is registered with a particular tenant, and to authenticate a device before accepting any data for processing from it. In addition to the above, this Device Registry also provides an implementation of Device Registry Management APIs for managing tenants, registration information and credentials of devices.</description>
     </item>
     <item>
-      <title>Configuring the Command Router Service</title>
-      <link>https://eclipse.dev/hono/docs/dev/admin-guide/command-router-config/</link>
+      <title>Configuring the Infinispan based Command Router Service</title>
+      <link>https://eclipse.dev/hono/docs/dev/admin-guide/infinispan-command-router-config/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://eclipse.dev/hono/docs/dev/admin-guide/command-router-config/</guid>
-      <description>&lt;p&gt;The Command Router service provides an implementation of Eclipse Hono™&amp;rsquo;s
+      <guid>https://eclipse.dev/hono/docs/dev/admin-guide/infinispan-command-router-config/</guid>
+      <description>&lt;p&gt;The Infinispan based Command Router service provides an implementation of Eclipse Hono™&amp;rsquo;s
+&lt;a href=&#34;https://eclipse.dev/hono/docs/hono/docs/dev/api/command-router/&#34;&gt;Command Router API&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Protocol Adapters&lt;/em&gt; use the &lt;em&gt;Command Router API&lt;/em&gt; to supply information that the Command Router service component
+can use to route command &amp;amp; control messages to the particular protocol adapter instances that the target devices are
+connected to.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Configuring the Redis based Command Router Service</title>
+      <link>https://eclipse.dev/hono/docs/dev/admin-guide/redis-command-router-config/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://eclipse.dev/hono/docs/dev/admin-guide/redis-command-router-config/</guid>
+      <description>&lt;p&gt;The Redis based Command Router service provides an implementation of Eclipse Hono™&amp;rsquo;s
 &lt;a href=&#34;https://eclipse.dev/hono/docs/hono/docs/dev/api/command-router/&#34;&gt;Command Router API&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Protocol Adapters&lt;/em&gt; use the &lt;em&gt;Command Router API&lt;/em&gt; to supply information that the Command Router service component
 can use to route command &amp;amp; control messages to the particular protocol adapter instances that the target devices are
@@ -111,7 +122,7 @@ Messaging Network&lt;/em&gt; that is used in Hono&amp;rsquo;s example deployment
       <link>https://eclipse.dev/hono/docs/dev/admin-guide/kafka-config/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://eclipse.dev/hono/docs/dev/admin-guide/kafka-config/</guid>
-      <description>&lt;p&gt;Hono may use an &lt;em&gt;Apache Kafka cluster&lt;/em&gt; as messaging infrastructure.&lt;/p&gt;</description>
+      <description>&lt;p&gt;Hono supports using an &lt;em&gt;Apache Kafka cluster&lt;/em&gt; as messaging infrastructure.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Google Pub/Sub Messaging Configuration</title>

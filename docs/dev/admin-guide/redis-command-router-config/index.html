@@ -7,18 +7,18 @@
     <meta name="generator" content="Relearn 4.2.5">
     <meta name="description" content="A set of micro-services for connecting millions of devices.">
     <meta name="author" content="The Eclipse Hono Project">
-    <title>Configuring the Command Router Service :: Eclipse Hono&trade; Vers.: dev</title>
-    <link href="/hono/docs/images/favicon.ico?1796703485" rel="icon" type="image/x-icon">
-    <link href="/hono/docs/css/nucleus.css?1796703485" rel="stylesheet">
-    <link href="/hono/docs/css/fontawesome-all.min.css?1796703485" rel="stylesheet">
-    <link href="/hono/docs/css/featherlight.min.css?1796703485" rel="stylesheet">
-    <link href="/hono/docs/css/perfect-scrollbar.min.css?1796703485" rel="stylesheet">
-    <link href="/hono/docs/css/auto-complete.css?1796703485" rel="stylesheet">
-    <link href="/hono/docs/css/theme.css?1796703485" rel="stylesheet">
-    <link href="/hono/docs/css/theme-hono.css?1796703485" rel="stylesheet" id="variant-style">
-    <link href="/hono/docs/css/ie.css?1796703485" rel="stylesheet">
-    <link href="/hono/docs/css/variant.css?1796703485" rel="stylesheet">
-    <link href="/hono/docs/css/print.css?1796703485" rel="stylesheet" media="print">
+    <title>Configuring the Redis based Command Router Service :: Eclipse Hono&trade; Vers.: dev</title>
+    <link href="/hono/docs/images/favicon.ico?1796790113" rel="icon" type="image/x-icon">
+    <link href="/hono/docs/css/nucleus.css?1796790113" rel="stylesheet">
+    <link href="/hono/docs/css/fontawesome-all.min.css?1796790113" rel="stylesheet">
+    <link href="/hono/docs/css/featherlight.min.css?1796790113" rel="stylesheet">
+    <link href="/hono/docs/css/perfect-scrollbar.min.css?1796790113" rel="stylesheet">
+    <link href="/hono/docs/css/auto-complete.css?1796790113" rel="stylesheet">
+    <link href="/hono/docs/css/theme.css?1796790113" rel="stylesheet">
+    <link href="/hono/docs/css/theme-hono.css?1796790113" rel="stylesheet" id="variant-style">
+    <link href="/hono/docs/css/ie.css?1796790113" rel="stylesheet">
+    <link href="/hono/docs/css/variant.css?1796790113" rel="stylesheet">
+    <link href="/hono/docs/css/print.css?1796790113" rel="stylesheet" media="print">
     <style>
       :not(pre) > code.copy-to-clipboard-code + span.copy-to-clipboard-button {
         display: none;
@@ -29,7 +29,7 @@
         border-right-width: 1px;
       }
     </style>
-    <script src="/hono/docs/js/variant.js?1796703485"></script>
+    <script src="/hono/docs/js/variant.js?1796790113"></script>
     <script>
       // hack to let hugo tell us how to get to the root when using relativeURLs, it needs to be called *url= for it to do its magic:
       // https://github.com/gohugoio/hugo/blob/145b3fcce35fbac25c7033c91c1b7ae6d1179da8/transform/urlreplacers/absurlreplacer.go#L72
@@ -45,24 +45,24 @@
       var baseUriFull='https:\/\/eclipse.dev\/hono\/docs/';
       variants.init( [ 'hono' ] );
     </script>
-    <script src="/hono/docs/js/jquery.min.js?1796703485"></script><link rel="stylesheet" href="/hono/docs/css/hono.css" />
+    <script src="/hono/docs/js/jquery.min.js?1796790113"></script><link rel="stylesheet" href="/hono/docs/css/hono.css" />
 <link rel="stylesheet" href="https://www.eclipse.org/eclipse.org-common/themes/solstice/public/stylesheets/vendor/cookieconsent/cookieconsent.min.css">
 
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@EclipseHono">
-<meta name="twitter:title" content="Configuring the Command Router Service :: Eclipse Hono&amp;trade; Vers.: dev">
+<meta name="twitter:title" content="Configuring the Redis based Command Router Service :: Eclipse Hono&amp;trade; Vers.: dev">
 <meta name="twitter:image" content="https://eclipse.dev/hono/docs/images/twitter_image.png">
 <meta name="twitter:description" content="A set of micro-services for connecting millions of devices.">
 
 
-<meta property="og:title" content="Configuring the Command Router Service :: Eclipse Hono&amp;trade; Vers.: dev" />
+<meta property="og:title" content="Configuring the Redis based Command Router Service :: Eclipse Hono&amp;trade; Vers.: dev" />
 <meta property="og:type" content="website" />
-<meta property="og:url" content="https://eclipse.dev/hono/docs/dev/admin-guide/command-router-config//" />
+<meta property="og:url" content="https://eclipse.dev/hono/docs/dev/admin-guide/redis-command-router-config//" />
 <meta property="og:image" content="https://eclipse.dev/hono/docs/images/twitter_image.png" />
 
   </head>
-  <body class="mobile-support" data-url="/hono/docs/dev/admin-guide/command-router-config/">
+  <body class="mobile-support" data-url="/hono/docs/dev/admin-guide/redis-command-router-config/">
     <div id="body" class="default-animation">
       <div id="sidebar-overlay"></div>
       <div id="toc-overlay"></div>
@@ -76,7 +76,7 @@
       <nav id="topbar" class="highlightable">
         <div>
           <div id="top-github-link">
-            <a class="github-link" title='Edit this page (CTRL+ALT+e)' href="https://github.com/eclipse-hono/hono/edit/master/site/documentation/content/admin-guide/command-router-config.md" target="blank">
+            <a class="github-link" title='Edit this page (CTRL+ALT+e)' href="https://github.com/eclipse-hono/hono/edit/master/site/documentation/content/admin-guide/redis-command-router-config.md" target="blank">
               <i class="fas fa-pen fa-fw"></i>
             </a>
           </div>
@@ -89,7 +89,7 @@
               <meta itemprop="itemListOrder" content="Descending" />
               <li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement"><meta itemprop="position" content="3" /><a itemprop="item" href="/hono/docs/dev/"><span itemprop="name">Documentation</span></a> > </li>
               <li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement"><meta itemprop="position" content="2" /><a itemprop="item" href="/hono/docs/dev/admin-guide/"><span itemprop="name">Admin Guide</span></a> > </li>
-              <li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement"><meta itemprop="position" content="1" /><a itemprop="item" href="/hono/docs/dev/admin-guide/command-router-config/" aria-disabled="true"><span itemprop="name">Configuring the Command Router Service</span></a></li>
+              <li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement"><meta itemprop="position" content="1" /><a itemprop="item" href="/hono/docs/dev/admin-guide/redis-command-router-config/" aria-disabled="true"><span itemprop="name">Configuring the Redis based Command Router Service</span></a></li>
             </ol>
           </div>
           <div class="default-animation progress">
@@ -114,10 +114,9 @@
     </li>
     <li><a href="#tenant-service-connection-configuration">Tenant Service Connection Configuration</a></li>
     <li><a href="#device-registration-service-connection-configuration">Device Registration Service Connection Configuration</a></li>
-    <li><a href="#data-grid-connection-configuration">Data Grid Connection Configuration</a>
+    <li><a href="#redis-connection-configuration">Redis Connection Configuration</a>
       <ul>
-        <li><a href="#infinispan-cache">Infinispan cache</a></li>
-        <li><a href="#redis-cache">Redis cache</a></li>
+        <li><a href="#connection-pool-sizing">Connection Pool Sizing</a></li>
       </ul>
     </li>
     <li><a href="#authentication-service-connection-configuration">Authentication Service Connection Configuration</a></li>
@@ -134,24 +133,25 @@
           </div>
           <article>
 
-<h1>Configuring the Command Router Service</h1>
-<p>The Command Router service provides an implementation of Eclipse Hono™&rsquo;s
+<h1>Configuring the Redis based Command Router Service</h1>
+<p>The Redis based Command Router service provides an implementation of Eclipse Hono™&rsquo;s
 <a href="/hono/docs/dev/api/command-router/">Command Router API</a>.</p>
 <p><em>Protocol Adapters</em> use the <em>Command Router API</em> to supply information that the Command Router service component
 can use to route command &amp; control messages to the particular protocol adapter instances that the target devices are
 connected to.</p>
-<p>The Command Router component provides an implementation of the Command Router API which uses a remote <em>data grid</em> for
-storing information about device connections. The data grid can be scaled out independently from the Command Router
-service components to meet the storage demands at hand.</p>
+<p>The Redis based Command Router component provides an implementation of the Command Router API which uses a remote
+<a href="https://redis.io">Redis</a> cluster for storing information about device connections. The Redis cluster can be scaled out
+independently from the Command Router service components to meet the storage demands at hand.</p>
 <p>The Command Router is implemented as a Quarkus application. It can be run either directly from the command line or by
-means of starting the corresponding <a href="https://hub.docker.com/r/eclipsehono/hono-service-command-router/">Docker image</a>
+means of starting the corresponding <a href="https://hub.docker.com/r/eclipsehono/hono-service-command-router-redis/">Docker image</a>
 created from it.</p>
 
-<div class="box notices cstyle info">
-    <div class="box-label"><i class="fa-fw fas fa-info-circle"></i> Info</div>
+<div class="box notices cstyle warning">
+    <div class="box-label"><i class="fa-fw fas fa-exclamation-triangle"></i> Warning</div>
     <div class="box-content">
-<p>The Command Router had originally been implemented as a Spring Boot application. That variant has been removed in Hono
-2.0.0.</p>
+<p>The Redis based variant is a recent addition that has not yet undergone extensive real-world validation. It is
+considered experimental and its configuration and behavior may change in future releases. Using it in production
+environments is not recommended at this stage.</p>
     </div>
 </div>
 <h2 id="service-configuration">Service Configuration</h2>
@@ -295,7 +295,7 @@ configuring the Command Router component.</p>
 <h3 id="dual-port">Dual Port</h3>
 <p>In test setups and some production scenarios Hono server may be configured to open one secure <strong>and</strong> one insecure port at the same time.</p>
 <p>This is achieved by configuring both ports correctly (see above). The server will fail to start if both ports are configured to use the same port number.</p>
-<p>Since the secure port may need different visibility in the network setup compared to the secure port, it has its own binding address <code>HONO_COMMANDROUTER_AMQP_INSECUREPORTBINDADDRESS</code>.
+<p>Since the insecure port may need different visibility in the network setup compared to the secure port, it has its own binding address <code>HONO_COMMANDROUTER_AMQP_INSECUREPORTBINDADDRESS</code>.
 This can be used to narrow the visibility of the insecure port to a local network e.g., while the secure port may be visible worldwide.</p>
 <h3 id="ephemeral-ports">Ephemeral Ports</h3>
 <p>Both the secure as well as the insecure port numbers may be explicitly set to <code>0</code>. The Command Router component will then use arbitrary (unused) port numbers determined by the operating system during startup.</p>
@@ -371,278 +371,10 @@ If the response doesn&rsquo;t contain a <em>cache directive</em> no data will be
 <p>Note that the adapter uses a single cache for all responses from the service regardless of the tenant identifier.
 Consequently, the Device Registration Service client configuration&rsquo;s <em>responseCacheMinSize</em> and <em>responseCacheMaxSize</em> properties
 determine the overall number of responses that can be cached.</p>
-<h2 id="data-grid-connection-configuration">Data Grid Connection Configuration</h2>
-<p>The Command Router component uses a cache to store device connection information. Two implementations are
-provided, each built into its own Docker image. A deployment uses exactly one of them:</p>
-<ul>
-<li>the <em>Infinispan</em> based variant (<code>hono-service-command-router-infinispan</code>) which uses either an embedded cache or a
-remote data grid, accessed via the Infinispan Hotrod protocol, and</li>
-<li>the <em>Redis</em> based variant (<code>hono-service-command-router-redis</code>) which uses a remote Redis server.</li>
-</ul>
-<h3 id="infinispan-cache">Infinispan cache</h3>
-<p>The following table provides an overview of the configuration variables and corresponding command line options for
-configuring the common aspects of the Infinispan based variant:</p>
-<table>
-<thead>
-<tr>
-<th style="text-align:left">OS Environment Variable<br>Java System Property</th>
-<th style="text-align:center">Mandatory</th>
-<th style="text-align:left">Default</th>
-<th style="text-align:left">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_COMMON_CACHENAME</code><br><code>hono.commandRouter.cache.common.cacheName</code></td>
-<td style="text-align:center">no</td>
-<td style="text-align:left"><code>command-router</code></td>
-<td style="text-align:left">The name of the cache</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_COMMON_CHECKKEY</code><br><code>hono.commandRouter.cache.common.checkKey</code></td>
-<td style="text-align:center">no</td>
-<td style="text-align:left"><code>KEY_CONNECTION_CHECK</code></td>
-<td style="text-align:left">The key used to check the health of the cache. This is only used in case of a remote cache.</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_COMMON_CHECKVALUE</code><br><code>hono.commandRouter.cache.common.checkValue</code></td>
-<td style="text-align:center">no</td>
-<td style="text-align:left"><code>VALUE_CONNECTION_CHECK</code></td>
-<td style="text-align:left">The value used to check the health of the cache. This is only used in case of a remote cache.</td>
-</tr>
-</tbody>
-</table>
-<p>The type of cache (embedded or remote) is determined during startup by means of the <code>HONO_COMMANDROUTER_CACHE_REMOTE_SERVERLIST</code>
-configuration variable. If the variable has a non empty value, a <a href="#remote-cache">remote cache</a> is configured.
-Otherwise, an <a href="#embedded-cache">embedded cache</a> is configured.</p>
-<h4 id="remote-cache">Remote cache</h4>
-<p>The following table provides an overview of the configuration variables and corresponding system properties for configuring the connection to the data grid:</p>
-<table>
-<thead>
-<tr>
-<th style="text-align:left">OS Environment Variable<br>Java System Property</th>
-<th style="text-align:center">Mandatory</th>
-<th style="text-align:left">Default</th>
-<th style="text-align:left">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_REMOTE_SERVERLIST</code><br><code>hono.commandRouter.cache.remote.serverList</code></td>
-<td style="text-align:center">yes</td>
-<td style="text-align:left">-</td>
-<td style="text-align:left">A list of remote servers in the form: <code>host1[:port][;host2[:port]]....</code>.</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_REMOTE_AUTHSERVERNAME</code><br><code>hono.commandRouter.cache.remote.authServerName</code></td>
-<td style="text-align:center">yes</td>
-<td style="text-align:left">-</td>
-<td style="text-align:left">The server name to indicate in the SASL handshake when authenticating to the server.</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_REMOTE_AUTHREALM</code><br><code>hono.commandRouter.cache.remote.authRealm</code></td>
-<td style="text-align:center">yes</td>
-<td style="text-align:left">-</td>
-<td style="text-align:left">The authentication realm for the SASL handshake when authenticating to the server.</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_REMOTE_AUTHUSERNAME</code><br><code>hono.commandRouter.cache.remote.authUsername</code></td>
-<td style="text-align:center">yes</td>
-<td style="text-align:left">-</td>
-<td style="text-align:left">The username to use for authenticating to the server.</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_REMOTE_AUTHPASSWORD</code><br><code>hono.commandRouter.cache.remote.authPassword</code></td>
-<td style="text-align:center">yes</td>
-<td style="text-align:left">-</td>
-<td style="text-align:left">The password to use for authenticating to the server.</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_REMOTE_SASLMECHANISM</code><br><code>hono.commandRouter.cache.remote.saslMechanism</code></td>
-<td style="text-align:center">yes</td>
-<td style="text-align:left">-</td>
-<td style="text-align:left">The SASL mechanism to use for authenticating to the server.</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_REMOTE_CLUSTER_[*]</code><br><code>hono.commandRouter.cache.remote.cluster.[*]</code></td>
-<td style="text-align:center">no</td>
-<td style="text-align:left">-</td>
-<td style="text-align:left">Alternate cluster definition. Example: <br>Property: <code>hono.commandRouter.cache.remote.cluster.siteA</code>, value: <code>hostA1:11222;hostA2:11223</code>.</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_REMOTE_CONNECTIONPOOL_EXHAUSTEDACTION</code><br><code>hono.commandRouter.cache.remote.connectionPool.exhaustedAction</code></td>
-<td style="text-align:center">no</td>
-<td style="text-align:left"><code>WAIT</code></td>
-<td style="text-align:left">Specifies what happens when asking for a connection from a server&rsquo;s pool, and that pool is exhausted. Valid values are <code>WAIT</code>, <code>CREATE_NEW</code> and <code>EXCEPTION</code>.</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_REMOTE_CONNECTIONPOOL_MAXACTIVE</code><br><code>hono.commandRouter.cache.remote.connectionPool.maxActive</code></td>
-<td style="text-align:center">no</td>
-<td style="text-align:left"><code>-1</code> (no limit)</td>
-<td style="text-align:left">Maximum number of connections per server.</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_REMOTE_CONNECTIONPOOL_MAXPENDINGREQUESTS</code><br><code>hono.commandRouter.cache.remote.connectionPool.maxPendingRequests</code></td>
-<td style="text-align:center">no</td>
-<td style="text-align:left"><code>-1</code> (no limit)</td>
-<td style="text-align:left">Specifies the maximum number of requests sent over a single connection at one instant.</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_REMOTE_CONNECTIONPOOL_MAXWAIT</code><br><code>hono.commandRouter.cache.remote.connectionPool.maxWait</code></td>
-<td style="text-align:center">no</td>
-<td style="text-align:left"><code>-1</code> (no limit)</td>
-<td style="text-align:left">Time to wait in milliseconds for a connection to become available if <code>exhaustedAction</code> is <code>WAIT</code>.</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_REMOTE_CONNECTIONPOOL_MINEVICTABLEIDLETIME</code><br><code>hono.commandRouter.cache.remote.connectionPool.minEvictableIdleTime</code></td>
-<td style="text-align:center">no</td>
-<td style="text-align:left"><code>-1</code> (no limit)</td>
-<td style="text-align:left">Minimum amount of time that an connection may sit idle in the pool.</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_REMOTE_CONNECTIONPOOL_MINIDLE</code><br><code>hono.commandRouter.cache.remote.connectionPool.minIdle</code></td>
-<td style="text-align:center">no</td>
-<td style="text-align:left"><code>-1</code> (no limit)</td>
-<td style="text-align:left">Minimum number of idle connections (per server) that should always be available.</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_REMOTE_CONNECTTIMEOUT</code><br><code>hono.commandRouter.cache.remote.connectTimeout</code></td>
-<td style="text-align:center">no</td>
-<td style="text-align:left"><code>60000</code></td>
-<td style="text-align:left">The timeout for connections in milliseconds.</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_REMOTE_DEFAULTEXECUTORFACTORY_POOLSIZE</code><br><code>hono.commandRouter.cache.remote.defaultExecutorFactory.poolSize</code></td>
-<td style="text-align:center">no</td>
-<td style="text-align:left"><code>99</code></td>
-<td style="text-align:left">Size of the thread pool.</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_REMOTE_DEFAULTEXECUTORFACTORY_THREADNAMEPREFIX</code><br><code>hono.commandRouter.cache.remote.defaultExecutorFactory.threadnamePrefix</code></td>
-<td style="text-align:center">no</td>
-<td style="text-align:left"><code>HotRod-client-async-pool</code></td>
-<td style="text-align:left">Prefix for the default executor thread names.</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_REMOTE_DEFAULTEXECUTORFACTORY_THREADNAMESUFFIX</code><br><code>hono.commandRouter.cache.remote.defaultExecutorFactory.threadnameSuffix</code></td>
-<td style="text-align:center">no</td>
-<td style="text-align:left">-</td>
-<td style="text-align:left">Suffix for the default executor thread names.</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_REMOTE_KEYALIAS</code><br><code>hono.commandRouter.cache.remote.keyAlias</code></td>
-<td style="text-align:center">no</td>
-<td style="text-align:left">-</td>
-<td style="text-align:left">The alias of the key to use, in case the keyStore contains multiple certificates.</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_REMOTE_KEYSTORECERTIFICATEPASSWORD</code><br><code>hono.commandRouter.cache.remote.keyStoreCertificatePassword</code></td>
-<td style="text-align:center">no</td>
-<td style="text-align:left">-</td>
-<td style="text-align:left">The certificate password in the keystore.</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_REMOTE_KEYSTOREFILENAME</code><br><code>hono.commandRouter.cache.remote.keyStoreFileName</code></td>
-<td style="text-align:center">no</td>
-<td style="text-align:left">-</td>
-<td style="text-align:left">The filename of a keystore to use when using client certificate authentication.</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_REMOTE_KEYSTOREPASSWORD</code><br><code>hono.commandRouter.cache.remote.keyStorePassword</code></td>
-<td style="text-align:center">no</td>
-<td style="text-align:left">-</td>
-<td style="text-align:left">The keystore password.</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_REMOTE_KEYSTORETYPE</code><br><code>hono.commandRouter.cache.remote.keyStoreType</code></td>
-<td style="text-align:center">no</td>
-<td style="text-align:left"><code>JKS</code></td>
-<td style="text-align:left">The keystore type.</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_REMOTE_SASLPROPERTIES_[*]</code><br><code>hono.commandRouter.cache.remote.saslProperties.[*]</code></td>
-<td style="text-align:center">no</td>
-<td style="text-align:left">-</td>
-<td style="text-align:left">A SASL property (specific to the used SASL mechanism).</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_REMOTE_SOCKETTIMEOUT</code><br><code>hono.commandRouter.cache.remote.socketTimeout</code></td>
-<td style="text-align:center">no</td>
-<td style="text-align:left"><code>60000</code></td>
-<td style="text-align:left">The timeout for socket read/writes in milliseconds.</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_REMOTE_SSLCIPHERS</code><br><code>hono.commandRouter.cache.remote.sslCiphers</code></td>
-<td style="text-align:center">no</td>
-<td style="text-align:left">-</td>
-<td style="text-align:left">A list of ciphers, separated with spaces and in order of preference, that are used during the SSL handshake to negotiate a cryptographic algorithm for key encryption. By default, the SSL protocol (e.g. TLSv1.2) determines which ciphers to use. You should customize the cipher list with caution to avoid vulnerabilities from weak algorithms. For details about cipher lists and possible values, refer to the <a href="https://www.openssl.org/docs/man1.1.1/man1/ciphers">OpenSSL documentation</a>.</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_REMOTE_SSLPROTOCOL</code><br><code>hono.commandRouter.cache.remote.sslProtocol</code></td>
-<td style="text-align:center">no</td>
-<td style="text-align:left">-</td>
-<td style="text-align:left">The SSL protocol to use (e.g. <code>TLSv1.2</code>).</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_REMOTE_TRUSTSTOREFILENAME</code><br><code>hono.commandRouter.cache.remote.trustStoreFileName</code></td>
-<td style="text-align:center">no</td>
-<td style="text-align:left">-</td>
-<td style="text-align:left">The path of the trust store.</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_REMOTE_TRUSTSTOREPASSWORD</code><br><code>hono.commandRouter.cache.remote.trustStorePassword</code></td>
-<td style="text-align:center">no</td>
-<td style="text-align:left">-</td>
-<td style="text-align:left">The password of the trust store.</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_REMOTE_TRUSTSTORETYPE</code><br><code>hono.commandRouter.cache.remote.trustStoreType</code></td>
-<td style="text-align:center">no</td>
-<td style="text-align:left"><code>JKS</code></td>
-<td style="text-align:left">The type of the trust store. Valid values are <code>JKS</code>, <code>JCEKS</code>, <code>PCKS12</code> and <code>PEM</code>.</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_REMOTE_USESSL</code><br><code>hono.commandRouter.cache.remote.useSSL</code></td>
-<td style="text-align:center">no</td>
-<td style="text-align:left"><code>false</code></td>
-<td style="text-align:left">Enable TLS (implicitly enabled if a trust store is set).</td>
-</tr>
-</tbody>
-</table>
-<p>See also the <a href="https://docs.jboss.org/infinispan/13.0/apidocs/org/infinispan/client/hotrod/configuration/package-summary.html#package.description">Infinispan Hotrod client documentation</a>.</p>
-<h4 id="embedded-cache">Embedded cache</h4>
-<p>The following table provides an overview of the configuration variables and corresponding system properties for configuring the embedded cache:</p>
-<table>
-<thead>
-<tr>
-<th style="text-align:left">OS Environment Variable<br>Java System Property</th>
-<th style="text-align:center">Mandatory</th>
-<th style="text-align:left">Default</th>
-<th style="text-align:left">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align:left"><code>HONO_COMMANDROUTER_CACHE_EMBEDDED_CONFIGURATIONFILE</code><br><code>hono.commandRouter.cache.embedded.configurationFile</code></td>
-<td style="text-align:center">yes</td>
-<td style="text-align:left">-</td>
-<td style="text-align:left">The absolute path to an Infinispan configuration file. Also see the <a href="https://docs.jboss.org/infinispan/13.0/configdocs/infinispan-config-13.0.html">Infinispan Configuration Schema</a>.</td>
-</tr>
-</tbody>
-</table>
-<h3 id="redis-cache">Redis cache</h3>
-
-<div class="box notices cstyle warning">
-    <div class="box-label"><i class="fa-fw fas fa-exclamation-triangle"></i> Warning</div>
-    <div class="box-content">
-<p>The Redis based variant is a recent addition that has not yet undergone extensive real-world validation. It is
-considered experimental and its configuration and behavior may change in future releases. Using it in production
-environments is not recommended at this stage.</p>
-    </div>
-</div>
-<p>The Redis based variant (<code>hono-service-command-router-redis</code>) stores device connection information in a remote Redis
-server. It uses the <a href="https://quarkus.io/guides/redis-reference">Quarkus Redis client</a> to connect to the server, so you
-configure the connection with that client&rsquo;s standard <code>quarkus.redis</code> properties.</p>
+<h2 id="redis-connection-configuration">Redis Connection Configuration</h2>
+<p>The Command Router component stores device connection information in a remote Redis instance/cluster.
+It uses the <a href="https://quarkus.io/guides/redis-reference">Quarkus Redis client</a> to connect to the server, so the connection
+can be configured by means of that client&rsquo;s properties (<code>quarkus.redis.*</code>).</p>
 <p>The following table provides an overview of the most commonly used configuration variables and corresponding system
 properties for configuring the connection to the Redis server:</p>
 <table>
@@ -703,7 +435,7 @@ to the <code>@dangerous</code> command category, so an ACL that denies <code>@da
 the check before each operation on multiple keys, which adds a round trip to the Redis server.</p>
     </div>
 </div>
-<h4 id="connection-pool-sizing">Connection pool sizing</h4>
+<h3 id="connection-pool-sizing">Connection Pool Sizing</h3>
 <p>The Redis client sends each Redis command over a connection from its pool. If all <code>quarkus.redis.max-pool-size</code>
 connections are busy, further Redis commands wait in a queue that holds up to <code>quarkus.redis.max-pool-waiting</code>
 entries. The client rejects the Redis commands that do not fit into the queue, and delivery of the affected device
@@ -809,12 +541,12 @@ Hono&rsquo;s Authentication Service does not allow caching of responses.</p>
         <script>
           var contentLangs=['en'];
         </script>
-        <script src="/hono/docs/js/auto-complete.js?1796703485"></script>
-        <script src="/hono/docs/js/lunr.min.js?1796703485"></script>
-        <script src="/hono/docs/js/lunr.stemmer.support.min.js?1796703485"></script>
-        <script src="/hono/docs/js/lunr.multi.min.js?1796703485"></script>
-        <script src="/hono/docs/js/lunr.en.min.js?1796703485"></script>
-        <script src="/hono/docs/js/search.js?1796703485"></script>
+        <script src="/hono/docs/js/auto-complete.js?1796790113"></script>
+        <script src="/hono/docs/js/lunr.min.js?1796790113"></script>
+        <script src="/hono/docs/js/lunr.stemmer.support.min.js?1796790113"></script>
+        <script src="/hono/docs/js/lunr.multi.min.js?1796790113"></script>
+        <script src="/hono/docs/js/lunr.en.min.js?1796790113"></script>
+        <script src="/hono/docs/js/search.js?1796790113"></script>
       </div>
       <div id="content-wrapper" class="highlightable">
         <ul class="topics">
@@ -840,7 +572,8 @@ Hono&rsquo;s Authentication Service does not allow caching of responses.</p>
           <li data-nav-id="/hono/docs/dev/admin-guide/auth-server-config/" title="Auth Server Configuration" class="dd-item"><a href="/hono/docs/dev/admin-guide/auth-server-config/">Auth Server Configuration</a></li>
           <li data-nav-id="/hono/docs/dev/admin-guide/mongodb-device-registry-config/" title="MongoDB Based Device Registry Configuration" class="dd-item"><a href="/hono/docs/dev/admin-guide/mongodb-device-registry-config/">MongoDB Based Device Registry Configuration</a></li>
           <li data-nav-id="/hono/docs/dev/admin-guide/jdbc-device-registry-config/" title="JDBC Based Device Registry Configuration" class="dd-item"><a href="/hono/docs/dev/admin-guide/jdbc-device-registry-config/">JDBC Based Device Registry Configuration</a></li>
-          <li data-nav-id="/hono/docs/dev/admin-guide/command-router-config/" title="Configuring the Command Router Service" class="dd-item active"><a href="/hono/docs/dev/admin-guide/command-router-config/">Command Router Service Configuration</a></li>
+          <li data-nav-id="/hono/docs/dev/admin-guide/infinispan-command-router-config/" title="Configuring the Infinispan based Command Router Service" class="dd-item"><a href="/hono/docs/dev/admin-guide/infinispan-command-router-config/">Infinispan based Command Router Service Configuration</a></li>
+          <li data-nav-id="/hono/docs/dev/admin-guide/redis-command-router-config/" title="Configuring the Redis based Command Router Service" class="dd-item active"><a href="/hono/docs/dev/admin-guide/redis-command-router-config/">Redis based Command Router Service Configuration</a></li>
           <li data-nav-id="/hono/docs/dev/admin-guide/http-adapter-config/" title="HTTP Adapter Configuration" class="dd-item"><a href="/hono/docs/dev/admin-guide/http-adapter-config/">HTTP Adapter Configuration</a></li>
           <li data-nav-id="/hono/docs/dev/admin-guide/mqtt-adapter-config/" title="MQTT Adapter Configuration" class="dd-item"><a href="/hono/docs/dev/admin-guide/mqtt-adapter-config/">MQTT Adapter Configuration</a></li>
           <li data-nav-id="/hono/docs/dev/admin-guide/amqp-adapter-config/" title="AMQP Adapter Configuration" class="dd-item"><a href="/hono/docs/dev/admin-guide/amqp-adapter-config/">AMQP Adapter Configuration</a></li>
@@ -901,17 +634,7 @@ Hono&rsquo;s Authentication Service does not allow caching of responses.</p>
                 <span>&nbsp;</span>
                 <div class="select-style">
                   <select id="select-language" onchange="location = baseUri + this.value;">
-                    <option id="stable" value="/hono/docs/admin-guide/command-router-config/">stable (2.7)</option>
-                    <option id="2.7" value="/hono/docs/2.7/admin-guide/command-router-config/">2.7</option>
-                    <option id="2.6" value="/hono/docs/2.6/admin-guide/command-router-config/">2.6</option>
-                    <option id="2.5" value="/hono/docs/2.5/admin-guide/command-router-config/">2.5</option>
-                    <option id="2.4" value="/hono/docs/2.4/admin-guide/command-router-config/">2.4</option>
-                    <option id="2.3" value="/hono/docs/2.3/admin-guide/command-router-config/">2.3</option>
-                    <option id="2.2" value="/hono/docs/2.2/admin-guide/command-router-config/">2.2</option>
-                    <option id="2.1" value="/hono/docs/2.1/admin-guide/command-router-config/">2.1</option>
-                    <option id="2.0" value="/hono/docs/2.0/admin-guide/command-router-config/">2.0</option>
-                    <option id="1.12" value="/hono/docs/1.12/admin-guide/command-router-config/">1.12</option>
-                    <option id="dev" value="/hono/docs/dev/admin-guide/command-router-config/" selected>dev</option>
+                    <option id="dev" value="/hono/docs/dev/admin-guide/redis-command-router-config/" selected>dev</option>
                   </select>
                 </div>
                 <div class="select-clear"></div>
@@ -948,10 +671,10 @@ Hono&rsquo;s Authentication Service does not allow caching of responses.</p>
         </div>
       </div>
     </aside>
-    <script src="/hono/docs/js/clipboard.min.js?1796703485"></script>
-    <script src="/hono/docs/js/perfect-scrollbar.min.js?1796703485"></script>
-    <script src="/hono/docs/js/featherlight.min.js?1796703485"></script>
-    <script src="/hono/docs/js/theme.js?1796703485"></script>
+    <script src="/hono/docs/js/clipboard.min.js?1796790113"></script>
+    <script src="/hono/docs/js/perfect-scrollbar.min.js?1796790113"></script>
+    <script src="/hono/docs/js/featherlight.min.js?1796790113"></script>
+    <script src="/hono/docs/js/theme.js?1796790113"></script>
 
 <script>
     (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':

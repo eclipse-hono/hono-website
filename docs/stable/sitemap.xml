@@ -1383,11 +1383,6 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="dev"
-                href="https://eclipse.dev/hono/docs/dev/admin-guide/command-router-config/"
-                />
-    <xhtml:link
-                rel="alternate"
                 hreflang="stable"
                 href="https://eclipse.dev/hono/docs/admin-guide/command-router-config/"
                 />

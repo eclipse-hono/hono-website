@@ -1335,62 +1335,10 @@
                 />
   </url>
   <url>
-    <loc>https://eclipse.dev/hono/docs/dev/admin-guide/command-router-config/</loc>
-    <xhtml:link
-                rel="alternate"
-                hreflang="stable"
-                href="https://eclipse.dev/hono/docs/admin-guide/command-router-config/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="2.7"
-                href="https://eclipse.dev/hono/docs/2.7/admin-guide/command-router-config/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="2.6"
-                href="https://eclipse.dev/hono/docs/2.6/admin-guide/command-router-config/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="2.5"
-                href="https://eclipse.dev/hono/docs/2.5/admin-guide/command-router-config/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="2.4"
-                href="https://eclipse.dev/hono/docs/2.4/admin-guide/command-router-config/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="2.3"
-                href="https://eclipse.dev/hono/docs/2.3/admin-guide/command-router-config/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="2.2"
-                href="https://eclipse.dev/hono/docs/2.2/admin-guide/command-router-config/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="2.1"
-                href="https://eclipse.dev/hono/docs/2.1/admin-guide/command-router-config/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="2.0"
-                href="https://eclipse.dev/hono/docs/2.0/admin-guide/command-router-config/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="1.12"
-                href="https://eclipse.dev/hono/docs/1.12/admin-guide/command-router-config/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="dev"
-                href="https://eclipse.dev/hono/docs/dev/admin-guide/command-router-config/"
-                />
+    <loc>https://eclipse.dev/hono/docs/dev/admin-guide/infinispan-command-router-config/</loc>
+  </url>
+  <url>
+    <loc>https://eclipse.dev/hono/docs/dev/admin-guide/redis-command-router-config/</loc>
   </url>
   <url>
     <loc>https://eclipse.dev/hono/docs/dev/admin-guide/http-adapter-config/</loc>
